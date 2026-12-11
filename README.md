@@ -22,7 +22,7 @@ Bourguet, L. (2026). *El Webfare en las familias jurídicas: teoría constitucio
 | v1.0.1-preprint | 2026-11-10 | [10.5281/zenodo.24111070](https://doi.org/10.5281/zenodo.24111070) | DOI de concepto en el PDF, el DOCX, el README y CITATION.cff; texto sin cambios |
 | v1.0.2-preprint | 2026-11-11 | [10.5281/zenodo.24125595](https://doi.org/10.5281/zenodo.24125595) | Composición: las direcciones de las referencias se tratan como enlaces y se parten dentro del margen; partición silábica del español; archivos renombrados a v1-0-2; texto sin cambios |
 | v1.0.3-preprint | 2026-11-11 | [10.5281/zenodo.24129938](https://doi.org/10.5281/zenodo.24129938) | Declaración de financiamiento (nota 1 y Declaraciones): reconocimiento oficial del proyecto WEBFARE (n.º FISA2022-00908, MUR, FISA 2022); el autor no recibió financiamiento personal; archivos renombrados a v1-0-3; resto del texto sin cambios |
-| v1.0.4-preprint | 2026-12-11 | (pendiente) | Cita de *California v. Meta* corregida en la nota 7 y en las fuentes: moción conjunta de 26-8-2026 (doc. 572), no sentencia; declaraciones finales actualizadas; archivos renombrados a v1-0-4; resto del texto sin cambios |
+| v1.0.4-preprint | 2026-12-11 | [10.5281/zenodo.25094478](https://doi.org/10.5281/zenodo.25094478) | Cita de *California v. Meta* corregida en la nota 7 y en las fuentes: moción conjunta de 26-8-2026 (doc. 572), no sentencia; declaraciones finales actualizadas; archivos renombrados a v1-0-4; resto del texto sin cambios |
 
 El DOI de concepto [10.5281/zenodo.24110937](https://doi.org/10.5281/zenodo.24110937) remite siempre a la última versión.
 
